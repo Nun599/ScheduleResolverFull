@@ -8,7 +8,7 @@ class ScheduleProvider extends ChangeNotifier {
 
   List<TaskModel> get tasks => _tasks;
 
-  void addTask({
+void addTask({
     required String title,
     required String category,
     required DateTime date,
@@ -16,7 +16,7 @@ class ScheduleProvider extends ChangeNotifier {
     required TimeOfDay endTime,
     required int urgency,
     required int importance,
-    required double estimatedEfforthours,
+    required double estimatedEffortHours,
     required String energyLevel,
   }) {
     final newTask = TaskModel(
@@ -28,7 +28,7 @@ class ScheduleProvider extends ChangeNotifier {
       endTime: endTime,
       urgency: urgency,
       importance: importance,
-      estimatedEfforthours: estimatedEfforthours,
+      estimatedEffortHours: estimatedEffortHours,
       energyLevel: energyLevel,
     );
     _tasks.add(newTask);
